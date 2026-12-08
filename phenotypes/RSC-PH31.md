@@ -4,6 +4,8 @@
 
 Template phenotype for identifying  prescription or administration events for a specified drug or vaccine 
 
+## Tags
+
 ## Overview
 
 This template phenotype identifies prescription or administration events for a specified drug or vaccine from longitudinal primary care records using a SNOMED CT codelist. The administration of a vaccine may be identified with either a code recording the administering of the vaccine or an entry in the prescription table for the vaccine itself. The phenotype returns a list of events per patient. Applied across populations, it supports estimation of prescribing rates or vaccine coverage, cohort construction, and derivation of a patient-level variable for downstream analysis.

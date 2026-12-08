@@ -4,6 +4,10 @@
 
 Identification of new cases of acute respiratory infection (ARI). 
 
+## Tags
+
+ARI, acute
+
 ## Overview
 
 This phenotype identifies new cases of acute respiratory infection (ARI) in primary care records using a combination of curated SNOMED CT codelists for defining conditions for ARI (see [https://pubmed.ncbi.nlm.nih.gov/39212059](https://pubmed.ncbi.nlm.nih.gov/39212059){: target="_blank" }). An interval rule reduces double-counting from follow-up consultations during the same illness period. This implementation is a partial operational definition of ARI. Applied across populations, the phenotype supports incidence estimation, cohort construction, and derivation of a patient-level variable for downstream analysis.
