@@ -1,7 +1,7 @@
 
 # Smoking Status
 
-## Brief description
+## Brief Description
 
 Determination of smoking status at a specified date.
 
@@ -47,7 +47,7 @@ This phenotype determines smoking status at a specified date using the most rece
 
   * Return **UNKNOWN**
 
-## Notes on use
+## Notes on Use
 
 * Applying this phenotype to primary care records can produce:
   * distributions of smoking status

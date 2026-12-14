@@ -1,6 +1,6 @@
 # Respiratory Syncytial Virus (RSV) Vaccination
 
-## Brief description
+## Brief Description
 
 Identification of respiratory syncytial virus (RSV) vaccination events.
 

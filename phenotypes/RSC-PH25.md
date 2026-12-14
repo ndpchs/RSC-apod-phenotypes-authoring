@@ -1,6 +1,6 @@
 # Amoxicillin Prescribed
 
-## Brief description
+## Brief Description
 
 Identification of amoxicillin prescribing events.
 

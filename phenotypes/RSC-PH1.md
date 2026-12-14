@@ -1,6 +1,6 @@
 # New cases of condition [T]
 
-## Brief description
+## Brief Description
 
 Template phenotype for identifying new cases of a specified condition.
 
@@ -40,7 +40,7 @@ A list of time-stamped events for the clinical condition of interest that are co
 
 * Return the list of the time-stamped events of all events that define a new case.
 
-## Notes on use
+## Notes on Use
 
 * Applying this phenotype to primary care records can produce:
   * case counts and incidence
@@ -48,9 +48,6 @@ A list of time-stamped events for the clinical condition of interest that are co
   * cohorts (for example, all patients with at least one case)
 
 
-## Template note
-
-Section will be removed
 
 
 ## Data Visualisation Flavour

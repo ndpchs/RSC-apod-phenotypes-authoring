@@ -1,6 +1,6 @@
 # Statins Prescribed
 
-## Brief description
+## Brief Description
 
 Identification of statin prescribing events.
 

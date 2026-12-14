@@ -1,6 +1,6 @@
 # Herpes Zoster (Shingles)
 
-## Brief description
+## Brief Description
 
 Identification of new cases of herpes zoster (shingles)
 

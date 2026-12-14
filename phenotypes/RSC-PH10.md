@@ -1,6 +1,6 @@
 # Acute Laryngitis
 
-## Brief description
+## Brief Description
 
 Identification of new cases of acute laryngitis.
 
@@ -11,6 +11,8 @@ ARI, acute
 ## Overview
 
 This phenotype identifies new cases of acute laryngitis in primary care records using a curated SNOMED CT codelist. An interval rule reduces double-counting from follow-up consultations during the same illness period. Applied across populations, the phenotype supports incidence estimation, cohort construction, and derivation of a patient-level variable for downstream analysis.
+
+SEE_ARI_BLAH_BLAH
 
 ## Template usage
 

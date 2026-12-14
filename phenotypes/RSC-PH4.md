@@ -1,6 +1,6 @@
 # Binary condition status [T]
 
-## Brief description
+## Brief Description
 
 Template phenotype for identifying the status of subject for a specified condition at a certain date
 
@@ -41,7 +41,7 @@ This template phenotype identifies cases of a chronic condition at a specified d
 
   * Return 0
 
-## Notes on use
+## Notes on Use
 
 * Applying this phenotype to primary care records can produce:
   * case counts and prevalence
@@ -49,9 +49,6 @@ This template phenotype identifies cases of a chronic condition at a specified d
   * cohorts (all patients with the condition)
   
   
-## Template note
-
-Section will be removed
 
 
 ## Data Visualisation Flavour

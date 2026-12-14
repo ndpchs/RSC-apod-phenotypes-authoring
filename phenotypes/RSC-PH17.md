@@ -1,6 +1,6 @@
 # Lower Respiratory Tract Infection (LRTI)
 
-## Brief description
+## Brief Description
 
 Identification of new cases of lower respiratory tract infection (LRTI). 
 
@@ -11,6 +11,8 @@ ARI, acute
 ## Overview
 
 This phenotype identifies new cases of lower respiratory tract infection (LRTI) in primary care records using a combination of curated SNOMED CT codelists for defining conditions for LRTI. An interval rule reduces double-counting from follow-up consultations during the same illness period. This implementation is a partial operational definition of LRTI. Applied across populations, the phenotype supports incidence estimation, cohort construction, and derivation of a patient-level variable for downstream analysis.
+
+SEE_ARI_BLAH_BLAH
 
 ## Template usage
 

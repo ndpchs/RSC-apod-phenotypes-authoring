@@ -1,7 +1,7 @@
 
 # Chronic Obstructive Pulmonary Disease (COPD)
 
-## Brief description
+## Brief Description
 
 Identification of chronic obstructive pulmonary disease status of subject
 

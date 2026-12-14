@@ -1,6 +1,6 @@
 # Dementia
 
-## Brief description
+## Brief Description
 
 Identification of dementia status of subject
 

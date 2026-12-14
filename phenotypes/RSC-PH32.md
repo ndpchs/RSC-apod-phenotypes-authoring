@@ -1,6 +1,6 @@
 # Measurements [T]
 
-## Brief description
+## Brief Description
 
 Template phenotype for identifying measurement events for a specified quantity
 
@@ -29,16 +29,13 @@ This template phenotype identifies measurement events for a specified quantity f
 
 * Return the list of all `candidate_events` including the associated recorded value.
 
-## Notes on use
+## Notes on Use
 
 * Applying this phenotype across a collection of patients can produce:
   * counts of subjects for whom measurements have been made
   * patient-level variables (for example, patient has had the quantity measured at least once)
   * cohorts (for example, all patients with at least one measurement of the specified quantity, or a measurement within a specific range)
 
-## Template note
-
-Section will be removed
 
 ## Data Visualisation Flavour
 

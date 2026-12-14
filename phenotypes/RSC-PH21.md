@@ -1,6 +1,6 @@
 # Varicella (Chickenpox)
 
-## Brief description
+## Brief Description
 
 Identification of new cases of varicella (chickenpox)
 

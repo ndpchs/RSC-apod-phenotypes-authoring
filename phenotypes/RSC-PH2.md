@@ -1,6 +1,6 @@
 # BMI Categorisation
 
-## Brief description
+## Brief Description
 
 Categorisation of body mass index (BMI) at a specified date using either categorical BMI codes or numeric BMI observations.
 
@@ -67,7 +67,7 @@ This phenotype assigns BMI category at a specified date using the most recent el
   * If the event code is in `bmi_30_39.9_codelist` -> return **BMI_OBESE**
   * If the event code is in `bmi_ge40_codelist` -> return **BMI_SEVERELY_OBESE**
 
-## Notes on use
+## Notes on Use
 
 * Applying this phenotype across a collection of patients can produce:
   * BMI category distributions

@@ -1,6 +1,6 @@
 # Ischaemic Heart Disease
 
-## Brief description
+## Brief Description
 
 Identification of ischaemic heart disease status of subject
 

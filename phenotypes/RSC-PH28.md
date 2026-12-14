@@ -1,6 +1,6 @@
 # Pulse Rate
 
-## Brief description
+## Brief Description
 
 Extraction of pulse rate measurements.
 

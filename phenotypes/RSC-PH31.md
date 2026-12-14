@@ -1,6 +1,6 @@
 # Prescription or administration of drug/vaccine [T]
 
-## Brief description
+## Brief Description
 
 Template phenotype for identifying  prescription or administration events for a specified drug or vaccine 
 
@@ -39,16 +39,13 @@ It is possible to filter the results so that the recording of two (or more) even
 
 * Return the list of all such events.
 
-## Notes on use
+## Notes on Use
 
 * Applying this phenotype across a collection of patients can produce:
   * counts of prescriptions or vaccinations
   * patient-level variables (for example, patient has been prescribed the specified drug at least once)
   * cohorts (for example, all patients with at least one prescription for the specified drug)
 
-## Template note
-
-Section will be removed
 
 ## Data Visualisation Flavour
 
