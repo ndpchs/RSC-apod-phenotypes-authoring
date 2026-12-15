@@ -12,28 +12,24 @@ ARI, acute
 
 This phenotype identifies new cases of acute respiratory infection (ARI) in primary care records using a combination of curated SNOMED CT codelists for defining conditions for ARI. An interval rule reduces double-counting from follow-up consultations during the same illness period. This implementation is a partial operational definition of ARI. Applied across populations, the phenotype supports incidence estimation, cohort construction, and derivation of a patient-level variable for downstream analysis.
 
-This phenotype is part of the algorithm discussed in further detail in [https://pubmed.ncbi.nlm.nih.gov/39212059](https://pubmed.ncbi.nlm.nih.gov/39212059){: target="_blank" }.
+This phenotype is part of a family of ARI algorithms discussed in further detail in [https://pubmed.ncbi.nlm.nih.gov/39212059](https://pubmed.ncbi.nlm.nih.gov/39212059){: target="_blank" }.
 
-| The following phenotypes are also part of this general algorithm: |
-|----------|
-| RSC-PH5 |
-| RSC-PH6 |
-| RSC-PH7 |
-| RSC-PH8 |
-| RSC-PH9 |
-| RSC-PH10 |
-| RSC-PH11|
-| RSC-PH12 |
-| RSC-PH13|
-| RSC-PH14 |
-| RSC-PH15 |
-| RSC-PH16 |
-| RSC-PH17 |
-| RSC-PH18 |
-| RSC-PH19 |
-| RSC-PH20 |
-
-SEE_ARI_BLAH_BLAH
+The following phenotypes are also part of this family of ARI algorithms: 
+R:RSC-PH5, 
+R:RSC-PH6, 
+R:RSC-PH7,
+R:RSC-PH8,
+R:RSC-PH9,
+R:RSC-PH10,
+R:RSC-PH11,
+R:RSC-PH12,
+R:RSC-PH13,
+R:RSC-PH14,
+R:RSC-PH15,
+R:RSC-PH16,
+R:RSC-PH17,
+R:RSC-PH18,
+R:RSC-PH19
 
 ## Template usage
 

@@ -12,7 +12,7 @@ ARI, acute
 
 This phenotype identifies new cases of exacerbation of asthma in primary care records using a curated SNOMED CT codelist for exacerbation presentations. An interval rule reduces double-counting from follow-up consultations during the same illness period. Applied across populations, the phenotype supports incidence estimation, cohort construction, and derivation of a patient-level variable for downstream analysis.
 
-SEE_ARI_BLAH_BLAH
+SEE_ARI_AS_IN_RSC-PH5
 
 ## Template usage
 
