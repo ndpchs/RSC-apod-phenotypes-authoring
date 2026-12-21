@@ -6,7 +6,7 @@ Identification of new cases of varicella (chickenpox)
 
 ## Tags
 
-VPD
+VPD, disease
 
 ## Overview
 

@@ -7,7 +7,7 @@ Identification of chronic obstructive pulmonary disease status of subject
 
 ## Tags
 
-chronic
+chronic, disease
 
 ## Overview
 

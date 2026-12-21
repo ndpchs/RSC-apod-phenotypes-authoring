@@ -6,7 +6,7 @@ Identification of new cases of lower respiratory tract infection (LRTI)
 
 ## Tags
 
-ARI, acute
+ARI, acute, disease
 
 ## Overview
 

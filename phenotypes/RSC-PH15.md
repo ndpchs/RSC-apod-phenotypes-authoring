@@ -6,7 +6,7 @@ Identification of new cases of chronic obstructive pulmonary disease (COPD) exac
 
 ## Tags
 
-ARI, acute
+ARI, acute, disease
 
 ## Overview
 

@@ -6,7 +6,7 @@ Identification of new cases of acute sinusitis
 
 ## Tags
 
-ARI, acute
+ARI, acute, disease
 
 ## Overview
 

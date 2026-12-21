@@ -6,7 +6,7 @@ Identification of new cases of herpes zoster (shingles)
 
 ## Tags
 
-VPD
+VPD, disease
 
 ## Overview
 

@@ -6,7 +6,7 @@ Identification of new cases of upper respiratory tract infection (URTI)
 
 ## Tags
 
-ARI, acute
+ARI, acute, disease
 
 ## Overview
 

@@ -6,7 +6,7 @@ Identification of new cases of influenza-like illness (ILI)
 
 ## Tags
 
-ARI, acute
+ARI, acute, disease
 
 ## Overview
 

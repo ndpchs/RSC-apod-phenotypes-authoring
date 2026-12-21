@@ -6,7 +6,7 @@ Identification of Diabetes Type 2 status of subject
 
 ## Tags
 
-chronic
+chronic, disease
 
 ## Overview
 

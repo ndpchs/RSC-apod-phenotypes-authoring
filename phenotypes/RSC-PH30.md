@@ -6,7 +6,7 @@ Identification of ischaemic heart disease status of subject
 
 ## Tags
 
-chronic
+chronic, disease
 
 ## Overview
 

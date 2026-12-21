@@ -6,7 +6,7 @@ Identification of new cases of acute pneumonia
 
 ## Tags
 
-ARI, acute
+ARI, acute, disease
 
 ## Overview
 

@@ -6,7 +6,7 @@ Identification of new cases of suspected COVID-19
 
 ## Tags
 
-ARI, acute
+ARI, acute, disease
 
 ## Overview
 

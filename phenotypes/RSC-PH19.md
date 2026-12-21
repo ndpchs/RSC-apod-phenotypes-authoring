@@ -6,7 +6,7 @@ Identification of new cases of exacerbation of chronic lung disease (ECLD)
 
 ## Tags
 
-ARI, acute
+ARI, acute, disease
 
 ## Overview
 
