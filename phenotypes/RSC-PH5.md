@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-Identification of new cases of influenza-like illness (ILI).
+Identification of new cases of influenza-like illness (ILI)
 
 ## Tags
 
@@ -12,7 +12,7 @@ ARI, acute
 
 This phenotype identifies new cases of influenza-like illness (ILI) in primary care records using a curated SNOMED CT codelist. An interval rule reduces double-counting from follow-up consultations during the same illness period. Applied across populations, the phenotype supports incidence estimation, cohort construction, and derivation of a patient-level variable for downstream analysis.
 
-Further information about the relationship of this phenotype to other phenotypes related to acute repiratory infection can be found in R:RSC-PH20
+Further information about the relationship of this phenotype to other phenotypes related to acute repiratory infection can be found in R:RSC-PH20.
 
 ## Template usage
 

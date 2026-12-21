@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-Template phenotype for identifying new cases of a specified condition.
+Template phenotype for identifying new cases of a specified condition
 
 ## Tags
 

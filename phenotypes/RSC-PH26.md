@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-Identification of statin prescribing events.
+Identification of statin prescribing events
 
 ## Tags
 

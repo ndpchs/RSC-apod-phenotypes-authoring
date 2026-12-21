@@ -3,7 +3,7 @@
 
 ## Brief Description
 
-Determination of smoking status at a specified date.
+Determination of smoking status at a specified date
 
 ## Tags
 

@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-Identification of respiratory syncytial virus (RSV) vaccination events.
+Identification of respiratory syncytial virus (RSV) vaccination events
 
 ## Tags
 

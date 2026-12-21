@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-Categorisation of body mass index (BMI) at a specified date using either categorical BMI codes or numeric BMI observations.
+Categorisation of body mass index (BMI) at a specified date using either categorical BMI codes or numeric BMI observations
 
 ## Tags
 

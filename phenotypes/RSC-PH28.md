@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-Extraction of pulse rate measurements.
+Extraction of pulse rate measurements
 
 ## Tags
 

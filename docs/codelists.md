@@ -69,7 +69,7 @@ The curation of the codelists is also focused on primary care and therefore the 
 The RSC codelists are curated by a team of GPs with terminology expertise, using an in-house tooling workflow for initial construction and maintenance across SNOMED CT releases.
 
 <a id="Versioning"></a>
-For each SNOMED CT release for which we publish an expansion, the logical definitions is checked. Changes in the expansion, or changes to the active status of items in the logical definition, are flagged automatically to the curators by our in-house tooling. The "logical definition version" date is the latest date that a change was made to the logical definition.
+For each SNOMED CT release for which we publish expansions, the logical definitions are checked. Changes in the expansion, or changes to the active status of items in the logical definition, are flagged automatically to the curators by our in-house tooling. The "logical definition version" date is the latest date that a change was made to the logical definition.
 
 For local RSC users, the RSC codelist numbering is aligned with identifiers in the in-house system. For example, RSC-C7199 corresponds to TADDS variable 7199.
 

@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-Identification of amoxicillin prescribing events.
+Identification of amoxicillin prescribing events
 
 ## Tags
 

@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-Identification of new cases of exacerbation of chronic lung disease (ECLD). 
+Identification of new cases of exacerbation of chronic lung disease (ECLD)
 
 ## Tags
 
@@ -12,7 +12,7 @@ ARI, acute
 
 This phenotype identifies new cases of exacerbation of chronic lung disease (ECLD) in primary care records using a combination of curated SNOMED CT codelists for defining conditions for ECLD. An interval rule reduces double-counting from follow-up consultations during the same illness period. This implementation is a partial operational definition of ECLD. Applied across populations, the phenotype supports incidence estimation, cohort construction, and derivation of a patient-level variable for downstream analysis.
 
-SEE_ARI_AS_IN_RSC-PH5
+Further information about the relationship of this phenotype to other phenotypes related to acute repiratory infection can be found in R:RSC-PH20.
 
 ## Template usage
 
