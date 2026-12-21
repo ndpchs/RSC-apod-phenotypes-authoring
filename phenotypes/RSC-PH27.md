@@ -6,7 +6,7 @@ Identification of respiratory syncytial virus (RSV) vaccination events
 
 ## Tags
 
-Imm
+vacc
 
 ## Overview
 

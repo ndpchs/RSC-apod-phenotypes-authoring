@@ -6,7 +6,7 @@ Categorisation of body mass index (BMI) at a specified date using either categor
 
 ## Tags
 
-Dem
+dem
 
 ## Overview
 

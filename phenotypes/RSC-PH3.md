@@ -7,7 +7,7 @@ Determination of smoking status at a specified date
 
 ## Tags
 
-Dem
+dem
 
 ## Overview
 
