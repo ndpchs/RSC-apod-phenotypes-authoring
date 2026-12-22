@@ -80,3 +80,27 @@ Non-template phenotype definitions reference specific codelists as algorithm par
 The same codelist can be reused in more than one phenotype. For example, RSC-C7221 appears in both the ECLD phenotype (RSC-PH19) and the ARI phenotype (RSC-PH20) as part of their combined condition codelists.
 
 A single phenotype may also use multiple codelists. For example RSC-PH27 uses both RSC-C7529 and RSC-C7654.
+
+## Usage data
+<a id="Usage_data"></a>
+
+Usage data in the codelist expansions are derived from two NHS sources:
+
+* Clinical (non-medications) codes : [[MI] SNOMED Code Usage in Primary Care](https://digital.nhs.uk/data-and-information/publications/statistical/mi-snomed-code-usage-in-primary-care)
+* Medications codes: [English Prescribing Dataset (EPD) with SNOMED Code](https://opendata.nhsbsa.net/dataset/english-prescribing-dataset-epd-with-snomed-code)
+
+Data are expressed as the usage of a particular code as a percentage of the total usage of all the codes in the expansion.
+
+In order to allow a basic distinction between recent and more historic usage data, "Usage" and "Usage(historic)" are provided. The former represents recent usage, and the latter gives a usage across a longer time period.
+
+The volumes, and availability of data from the two sources differ, so the time periods for which data are presented are different:
+
+|| "Usage" | "Usage (historic)"  |
+|---|---|---|
+|Clinical (non-meds)| 1 Aug 2025 to 31 July 2026|1 Aug 2011 to 31 July 2026| 
+| Meds | August 2026 | November 2020 and August 2026 | 
+
+
+
+
+
