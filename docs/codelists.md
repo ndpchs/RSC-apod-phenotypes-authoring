@@ -86,8 +86,8 @@ A single phenotype may also use multiple codelists. For example RSC-PH27 uses bo
 
 Usage data in the codelist expansions are derived from two NHS sources:
 
-* Clinical (non-medications) codes : [[MI] SNOMED Code Usage in Primary Care](https://digital.nhs.uk/data-and-information/publications/statistical/mi-snomed-code-usage-in-primary-care)
-* Medications codes: [English Prescribing Dataset (EPD) with SNOMED Code](https://opendata.nhsbsa.net/dataset/english-prescribing-dataset-epd-with-snomed-code)
+* Clinical (non-medications) codes : [[MI] SNOMED Code Usage in Primary Care](https://digital.nhs.uk/data-and-information/publications/statistical/mi-snomed-code-usage-in-primary-care) (Contains information from NHS England, licenced under the current version of the Open Government Licence)
+* Medications codes: [English Prescribing Dataset (EPD) with SNOMED Code](https://opendata.nhsbsa.net/dataset/english-prescribing-dataset-epd-with-snomed-code) (NHSBSA Copyright 2021-2026)
 
 Data are expressed as the usage of a particular code as a percentage of the total usage of all the codes in the expansion.
 
@@ -100,6 +100,11 @@ The volumes, and availability of data from the two sources differ, so the time p
 |Clinical (non-meds)| 1 Aug 2025 to 31 July 2026|1 Aug 2011 to 31 July 2026| 
 | Meds | August 2026 | November 2020 and August 2026 | 
 
+Note that these usage statistics are purely indicative to help assess the approximate relative importance of codes in codelists, and to help to determine whether any possibly contentious inclusion or exclusion decisions are likely to generate significant differences in phenotype results. The source NHS data should be used for formal analyses. 
+
+Also note that these figures are derived from national data: usage in the RCGP-RSC databases may vary.
+
+The nationally published data does not included EMIS codes. These are shown with usage as N/A (not available) and are sorted to a position just above codes with a usage of 0.00%.
 
 
 
